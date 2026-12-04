@@ -53,7 +53,7 @@ jobs:
         with:
           name: github-repo-navigator-dist
           path: dist/
-          retention-days: 14
+          retention-days: 1
 
       - name: Upload browser test evidence
         if: always()
@@ -63,5 +63,5 @@ jobs:
           path: |
             test-results/
             playwright-report/
-          retention-days: 14
+          retention-days: 1
           if-no-files-found: ignore
